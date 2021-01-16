@@ -23,7 +23,7 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
 
 # Meta
 
-[tags](tags)
+[Tags](tags)
 
 This wiki has been built using:
 - [vimwiki](https://github.com/vimwiki/vimwiki)
