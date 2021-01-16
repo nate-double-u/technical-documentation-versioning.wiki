@@ -15,6 +15,7 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
 - Versioning Schemes
   - Folder based versioning
   - Subdomain based versioning
+  - Query strings
 - [Examples](20210116-1048-5)
 
 # Meta
