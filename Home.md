@@ -33,7 +33,7 @@ Project board: https://github.com/nate-double-u/hugo-versions-presentation/proje
 
 [Tags](tags)
 
-This presentation is being built for the [Cloud Native Computing Foundation](https://www.cncf.io/).
+This research is being done for the [Cloud Native Computing Foundation](https://www.cncf.io/).
 
 This wiki has been built using:
 - [vimwiki](https://github.com/vimwiki/vimwiki)
