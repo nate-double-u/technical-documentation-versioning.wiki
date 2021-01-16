@@ -17,8 +17,17 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
   - Subdomain based versioning
   - Query strings
 - [Examples](20210116-1048-5)
+- References/Credits
+- Questions
+- Thanks
 
 # Meta
 
 [tags](tags)
+
+This wiki has been built using:
+- [vimwiki](https://github.com/vimwiki/vimwiki)
+- [vim-zettel](https://github.com/michal-h21/vim-zettel)
+
+template test
 
