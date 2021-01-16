@@ -10,6 +10,7 @@
 ## compartmentalization
 
 - [Compartmentalization](20210116-1110-7)
+- [Considerations](20210116-1016-4)
 
 ## discussion
 
@@ -22,3 +23,4 @@
 ## swichability
 
 - [Switchability](20210116-1112-8)
+- [Considerations](20210116-1016-4)
