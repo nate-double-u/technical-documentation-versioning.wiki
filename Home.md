@@ -20,5 +20,4 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
 # Meta
 
 [tags](tags)
-[license](LICENSE)
 
