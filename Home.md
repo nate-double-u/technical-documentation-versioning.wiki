@@ -9,14 +9,20 @@ Project board: https://github.com/nate-double-u/hugo-versions-presentation/proje
 
 [Conversations about versioning](20210115-1607-2)
 
+# Scope
+
+- Audience: CNCF Project Maintainers
+- Describe the main concerns when trying to decide on a versioning system for documentation
+- Focus on tools that CNCF projects are using, primarily [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/)
+- Describe options for documentation versioning systems
+- Provide examples of best practices
+  - Attempt to keep any explanations/code samples evergreen, i.e. concepts > implementation
+
 # Topics/Slides
 
 - Introduction
 - [Considerations](20210116-1016-4)
-- Versioning Schemes
-  - Folder based versioning
-  - Subdomain based versioning
-  - Query strings
+- [Versioning Schemes](20210116-1404-10)
 - [Examples](20210116-1048-5)
 - Questions
 - Thanks
@@ -26,6 +32,8 @@ Project board: https://github.com/nate-double-u/hugo-versions-presentation/proje
 # Meta
 
 [Tags](tags)
+
+This presentation is being built for the [Cloud Native Computing Foundation](https://www.cncf.io/).
 
 This wiki has been built using:
 - [vimwiki](https://github.com/vimwiki/vimwiki)

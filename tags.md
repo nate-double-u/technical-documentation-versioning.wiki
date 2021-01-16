@@ -20,6 +20,25 @@
 
 - [Examples](20210116-1048-5)
 
+## localisation
+
+- [Localisation](20210116-1413-11)
+- [Considerations](20210116-1016-4)
+
+## navigation
+
+- [Navigation](20210116-1402-9)
+- [Considerations](20210116-1016-4)
+
+## schemes
+
+- [Versioning Schemes](20210116-1404-10)
+
+## search
+
+- [Searchability](20210116-1439-12)
+- [Considerations](20210116-1016-4)
+
 ## swichability
 
 - [Switchability](20210116-1112-8)
