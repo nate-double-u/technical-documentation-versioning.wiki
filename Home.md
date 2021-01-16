@@ -28,6 +28,6 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
 This wiki has been built using:
 - [vimwiki](https://github.com/vimwiki/vimwiki)
 - [vim-zettel](https://github.com/michal-h21/vim-zettel)
-- [Github wiki](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
+- [GitHub wiki](https://docs.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis)
   - Clone this wiki: `git clone git@github.com:nate-double-u/hugo-versions-presentation.wiki.git`
 
