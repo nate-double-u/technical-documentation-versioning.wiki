@@ -18,6 +18,7 @@
 
 ## example
 
+- [Velero](20210118-1121-15)
 - [Examples](20210116-1048-5)
 
 ## localisation
@@ -32,6 +33,9 @@
 
 ## schemes
 
+- [Velero](20210118-1121-15)
+- [Folder based](20210118-1103-14)
+- [None (don't version)](20210118-1034-13)
 - [Versioning Schemes](20210116-1404-10)
 
 ## search
