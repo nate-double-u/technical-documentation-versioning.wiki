@@ -11,7 +11,7 @@ Project board: https://github.com/nate-double-u/hugo-versions-presentation/proje
 
 # Scope
 
-- Audience: CNCF Project Maintainers
+- Audience: CNCF Project Maintainers / CNCF Techdocs Team
 - Describe the main concerns when trying to decide on a versioning system for documentation
 - Focus on tools that CNCF projects are using, primarily [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/)
 - Describe options for documentation versioning systems
