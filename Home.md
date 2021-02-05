@@ -14,19 +14,18 @@ Project board: https://github.com/nate-double-u/hugo-versions-presentation/proje
 - Audience: CNCF Project Maintainers / CNCF Techdocs Team
 - Describe the main concerns when trying to decide on a versioning system for documentation
 - Focus on tools that CNCF projects are using, primarily [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/)
+  - Algolia? (Search is important here too.)
 - Describe options for documentation versioning systems
 - Provide examples of best practises
   - Attempt to keep any explanations/code samples evergreen, i.e. concepts > implementation
 
 # Topics/Slides
 
-- Introduction
+- [Introduction](20210204-1639-21)
 - [Considerations](20210116-1016-4)
 - [Versioning Schemes](20210116-1404-10)
 - [Examples](20210116-1048-5)
 - Questions
-- Thanks
-  - Credits
 - References
 
 # Meta
