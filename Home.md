@@ -4,8 +4,8 @@ using [Hugo](https://gohugo.io/) and [Netlify](https://www.netlify.com/).
 
 # Resources
 
-Project repo: https://github.com/nate-double-u/hugo-versions-presentation  
-Project board: https://github.com/nate-double-u/hugo-versions-presentation/projects/1
+Project repo: https://github.com/nate-double-u/technical-documentation-versioning  
+Project board: https://github.com/nate-double-u/technical-documentation-versioning/projects/1
 
 [Conversations about versioning](20210115-1607-2)
 
@@ -38,5 +38,5 @@ This wiki has been built using:
 - [vimwiki](https://github.com/vimwiki/vimwiki)
 - [vim-zettel](https://github.com/michal-h21/vim-zettel)
 - [GitHub wiki](https://docs.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis)
-  - Clone this wiki locally: `git clone git@github.com:nate-double-u/hugo-versions-presentation.wiki.git`
+  - Clone this wiki locally: `git clone git@github.com:nate-double-u/technical-documentation-versioning.wiki.git`
 
