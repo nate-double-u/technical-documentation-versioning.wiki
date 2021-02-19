@@ -12,6 +12,10 @@
 - [Compartmentalization](20210116-1110-7)
 - [Considerations](20210116-1016-4)
 
+## configuration
+
+- [Historical vs configuration](20210219-1105-22)
+
 ## cookies
 
 - [Cookies](20210125-1159-18)
@@ -29,6 +33,10 @@
 
 - [Folder based](20210118-1103-14)
 
+## historic
+
+- [Historical vs configuration](20210219-1105-22)
+
 ## localization
 
 - [Localization](20210116-1413-11)
@@ -45,6 +53,7 @@
 
 ## reference
 
+- [Historical vs configuration](20210219-1105-22)
 - [Query strings](20210122-1537-17)
 - [Velero](20210118-1121-15)
 
